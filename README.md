@@ -1,28 +1,22 @@
-# Hi, I'm Enzo Farias de Moraes 👋
+# Enzo Farias de Moraes
 
-I work on **process automation and AI agents**. At Itaú Unibanco, I build workflows with **Power Automate** and **Python** for recurring tasks such as follow-ups and reporting. I also build conversational agents with **Microsoft Copilot Studio**.
+**Process automation · AI agents · Data**
 
-I'm studying Data Science at Fatec Baixada Santista and use **SQL** to query and validate data.
+At Itaú Unibanco, I build workflows with **Power Automate** and **Python** for recurring tasks such as follow-ups and reporting. I also build conversational agents with **Microsoft Copilot Studio** and use **SQL** to query and validate data. I'm studying Data Science at Fatec Baixada Santista.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](
-https://www.linkedin.com/in/enzo-farias-de-moraes-488356224)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/enzo-farias-de-moraes-488356224)
 
+## Selected public projects
 
-![Enzo's GitHub stats](https://github-readme-stats.vercel.app/api?username=EnzoMoraes-full&show_icons=true&theme=synthwave)
+| Project | What to look for |
+| --- | --- |
+| [Python and machine learning notebooks](https://github.com/EnzoMoraes-full/Beginner-Python-Challengess) | Academic studies in PCA, text summarization and regression. |
+| [Data cleaning in R](https://github.com/EnzoMoraes-full/Data-cleaning-R) | Checks for missing and out-of-range values, category standardization and CSV export. |
+| [PI-IV: risk classification](https://github.com/EnzoMoraes-full/PI-IV) | Group coursework on data preparation, logistic regression and model evaluation. |
+| [Data visualization in R](https://github.com/EnzoMoraes-full/R_Graphic_Development) | A bar chart comparing municipal spending relative to GDP. |
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EnzoMoraes-full&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-# Technologies I use on a daily basis! ✍️
+## Coursework and labs
 
-<div style="display: inline_block">
-    <img align="center" alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white">
-    <img align="center" alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white">
-     <img align="center" alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-      <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> 
-      <img align="center" alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-</div><br>
-
-
- Spoken Languages: English 🇺🇸 and Portuguese 🇧🇷
-
-## Technology fanatic, education transforms lives!
-
+- [MapReduce with Python](https://github.com/EnzoMoraes-full/05-pratica-mapreduce): Fatec lab fork covering word counts and local benchmarking.
+- [Docker and NGINX](https://github.com/EnzoMoraes-full/02-containers_Enzo): Fatec lab fork on container basics.
+- [Deep Q-Learning in Haskell](https://github.com/EnzoMoraes-full/gridworld-deepq-haskell): study fork of [Robert Richard's Dungeon AI](https://github.com/robertrichard86/gridworld-deepq-haskell).
