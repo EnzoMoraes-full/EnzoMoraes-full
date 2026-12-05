@@ -1,4 +1,8 @@
-# Hello! I am Enzo Farias de Moraes! 👋
+# Hi, I'm Enzo Farias de Moraes 👋
+
+I work on **process automation and AI agents**. At Itaú Unibanco, I build workflows with **Power Automate** and **Python** for recurring tasks such as follow-ups and reporting. I also build conversational agents with **Microsoft Copilot Studio**.
+
+I'm studying Data Science at Fatec Baixada Santista and use **SQL** to query and validate data.
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](
 https://www.linkedin.com/in/enzo-farias-de-moraes-488356224)
